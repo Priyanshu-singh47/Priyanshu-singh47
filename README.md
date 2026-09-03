@@ -13,7 +13,7 @@
 ## 🛠️ Tech Stack
 
 **Languages:**
-C++ | Python | C | JavaScript | SQL | R
+C++ | C | JavaScript | SQL 
 
 **Web Development:**
 React.js | Node.js | Express.js | MongoDB | REST APIs
@@ -22,10 +22,10 @@ React.js | Node.js | Express.js | MongoDB | REST APIs
 Python | NumPy | Pandas | Scikit-learn | Data Analysis | Data Visualization
 
 **Tools:**
-Git | GitHub | VS Code | MySQL | Linux | Power BI | Excel
+Git | GitHub | VS Code | MySQL
 
 **Interests:**
-DSA | Software Development | Data Analytics | Business Analytics | Finance | Financial Markets
+Software Development | Data Analytics | Business Analytics | Finance | Financial Markets
 
 ---
 
