@@ -39,11 +39,6 @@ A full-stack MERN platform for organizing and tracking placement preparation, in
 
 Machine learning project focused on applying data preprocessing, analysis and predictive modeling to a real-world problem.
 
-### 🔹 Bosch Profit Diagnostic
-
-**SQL | Excel | Power BI | Python (Pandas)**
-Analyzed Bosch profitability using hypothesis-driven business analysis, KPI decomposition and SQL-based regional/product analysis to identify key drivers of margin decline.
-
 ---
 
 ## 📊 What I'm Working On
